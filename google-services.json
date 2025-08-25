@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "710023205381",
+    "firebase_url": "https://fir-demo-8873f.firebaseio.com",
+    "project_id": "fir-demo-8873f",
+    "storage_bucket": "fir-demo-8873f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:710023205381:android:0bb3424457b5ceba",
+        "android_client_info": {
+          "package_name": "mahi.mango.com"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "710023205381-p2k15tdod292v56estp4btol70bj01u4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjNPcyqL5VSW027mUMUcmY9Dpy7keDsZw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "710023205381-p2k15tdod292v56estp4btol70bj01u4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
